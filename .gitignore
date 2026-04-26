@@ -1,0 +1,7 @@
+bin/
+obj/
+build/
+*.o
+roms/
+*.gb
+*.gbc
